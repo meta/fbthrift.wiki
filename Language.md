@@ -1,6 +1,6 @@
 # Table of Contents:
-* Numbers
-* Comments
+* [Numbers](https://github.com/facebook/fbthrift/wiki/Language#numbers)
+* [Comments](https://github.com/facebook/fbthrift/wiki/Language#comments)
 
 ## Numbers
 Thrift accepts numbers in three different bases.
