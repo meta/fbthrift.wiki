@@ -1,6 +1,7 @@
 ## Numbers
 Thrift accepts numbers in three different bases.
-* Integers(base 10):
+
+**Integers(base 10):**
 ```
 // Whole Numbers: 
 0, +375, -53
@@ -10,14 +11,15 @@ Thrift accepts numbers in three different bases.
 // Note: Exponents have to be whole numbers
 1e2, -1e6, 1.5e3
 ```
-* Octal (base 8):
+
+**Octal (base 8):**
 ```
 // Numbers have to start with '0' to be marked as octal.
 // Note: No floating or negative octals
 00, 01, 02, ..., 07, 010, 011
 ```
 
-* Hexadecimal (base 16):
+**Hexadecimal (base 16):**
 ```
 // Numbers have to start with '0x' to be marked as hexadecimal.
 // Note: Both lower and upper case are acceptable
