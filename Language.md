@@ -1,3 +1,7 @@
+# Table of Contents:
+* Numbers
+* Comments
+
 ## Numbers
 Thrift accepts numbers in three different bases.
 
