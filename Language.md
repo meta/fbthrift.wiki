@@ -1,20 +1,18 @@
 ## Numbers
 Thrift accepts numbers in three different bases.
-* Integers(base 10):
-```
-// Integers:
+Integers(base 10):
+// Integers: 
 0, +375, -53, 
 // Floating Point:
 0.1, +123.456, -591.00
 // Scientific Notation:
 1e2, -1e6, 1.5e3  //Note: Exponents have to be whole numbers
-```
 
-* Octal (base 8)
+Octal (base 8)
 
-* Hexadecimal (base 16)
+Hexadecimal (base 16)
 
-* Decimal (base 10)
+Decimal (base 10)
 
 ## Comments
 There are 3 different ways to add a comment to a thrift file.
