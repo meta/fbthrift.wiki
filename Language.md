@@ -3,7 +3,7 @@ Thrift accepts numbers in three different bases.
 * Integers(base 10):
 ```
 // Whole Numbers: 
-0, +375, -53, 
+0, +375, -53
 // Floating Point:
 0.1, +123.456, -591.00
 // Scientific Notation:
