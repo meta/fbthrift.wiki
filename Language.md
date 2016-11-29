@@ -1,3 +1,13 @@
+## Numbers
+Thrift accepts numbers in three different bases.
+* Integers and Floating P(base 10)
+
+* Octal (base 8)
+
+* Hexadecimal (base 16)
+
+* Decimal (base 10)
+
 ## Comments
 There are 3 different ways to add a comment to a thrift file.
 
