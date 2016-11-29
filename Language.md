@@ -31,6 +31,7 @@ Thrift accepts numbers in three different bases.
 There are 3 different ways to add a comment to a thrift file.
 
 **Single line:**
+
 Commenting with hash(#) or double slash(//) or slash-star delimiters(/* */)
 ```
 # This is a thrift comment
@@ -39,6 +40,7 @@ Commenting with hash(#) or double slash(//) or slash-star delimiters(/* */)
 ```
 
 **Multi line:**
+
 Comments are only accepted with slash-star delimiters (/* */)
 ```
 /*
