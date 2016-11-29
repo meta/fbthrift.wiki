@@ -7,12 +7,14 @@ Thrift accepts numbers in three different bases.
 // Floating Point:
 0.1, +123.456, -591.00
 // Scientific Notation:
-1e2, -1e6, 1.5e3  //Note: Exponents have to be whole numbers
+// Note: Exponents have to be whole numbers
+1e2, -1e6, 1.5e3
 ```
 * Octal (base 8):
 ```
 // Numbers have to start with '0' to be marked as octal.
-00, 01, 02, ..., 07, 010, 011 //Note: No floating or negative octals
+// Note: No floating or negative octals
+00, 01, 02, ..., 07, 010, 011
 ```
 
 * Hexadecimal (base 16):
