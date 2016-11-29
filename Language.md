@@ -7,9 +7,9 @@ Single line commenting with hash(#) or double slash(//)
 // This is a thrift comment too!
 ```
 
-Multi line commenting with slash-start delimiters (/* */)
+Multi line commenting with slash-star delimiters (/* */)
 ```
-/* Single line commenting with delimeters */
+/* Single line commenting with delimiters */
 
 /*
 This is a comment that can span
