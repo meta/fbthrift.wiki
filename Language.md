@@ -50,7 +50,9 @@ multiple lines
  * You can format your comments to your liking
  */
 
-// You can also use single line
-// to simulate multi line comments
+/////////////////////////////////////////////////
+//////  Or use single line to simulate   ////////
+//////  and format multi line comments   ////////
+/////////////////////////////////////////////////
 ```
 
