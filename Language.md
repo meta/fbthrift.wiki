@@ -10,14 +10,18 @@ Thrift accepts numbers in three different bases.
 1e2, -1e6, 1.5e3  //Note: Exponents have to be whole numbers
 ```
 * Octal (base 8):
+```
 // Numbers have to start with '0' to be marked as octal.
 00, 01, 02, ..., 07, 010, 011 //Note: No floating or negative octals
+```
 
 * Hexadecimal (base 16):
+```
 // Numbers have to start with '0x' to be marked as hexadecimal.
 // Note: Both lower and upper case are acceptable
 0x0, 0x1, ..., 0x9, 0xa, ..., 0xF, 0x10
 0xffffff, 0xFfFfFf, 0x123AbC 
+```
 
 ## Comments
 There are 3 different ways to add a comment to a thrift file.
