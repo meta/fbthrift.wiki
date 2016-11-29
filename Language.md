@@ -1,6 +1,14 @@
 ## Numbers
 Thrift accepts numbers in three different bases.
-* Integers and Floating P(base 10)
+* Integers(base 10):
+```
+// Integers:
+0, +375, -53, 
+// Floating Point:
+0.1, +123.456, -591.00
+// Scientific Notation:
+1e2, -1e6, 1.5e3  //Note: Exponents have to be whole numbers
+```
 
 * Octal (base 8)
 
